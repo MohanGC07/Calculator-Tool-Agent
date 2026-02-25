@@ -14,8 +14,8 @@ This project showcases how to build a deterministic, tool-augmented LLM agent us
 
 ## 🚀 Live Demo
 
-👉 https://your-app-name.streamlit.app  
-*(Replace with your deployed link if available)*
+👉 https://calculator-tool-agent.streamlit.app/
+
 
 ---
 
@@ -114,7 +114,7 @@ calculator-tool-agent/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/calculator-tool-agent.git
+git clone https://github.com/MohanGC07/Calculator-Tool-Agent.git
 cd calculator-tool-agent
 ```
 
@@ -242,12 +242,6 @@ After completing this project, you understand:
 - How tool routing works internally
 - How to reduce hallucinations with deterministic execution
 - How professional agent systems are structured
-
----
-
-## 📜 License
-
-MIT License
 
 ---
 
